@@ -1,0 +1,6 @@
+{
+  "name": "KisiAI",
+  "description": "Asisten penjawab soal berbasis bank kisi-kisi lokal dengan dukungan impor .xlsx, pencadangan JSON, dan analisis screenshot AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

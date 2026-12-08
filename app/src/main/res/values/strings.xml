@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">KisiAI</string>
+    <string name="nav_ask">Tanya AI</string>
+    <string name="nav_bank">Bank Kisi</string>
+    <string name="nav_vault">Impor &amp; Vault</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="cd_hero_banner">Ilustrasi indeks pengetahuan lokal KisiAI</string>
+    <string name="cd_screenshot_preview">Pratinjau tangkapan layar soal</string>
+    <string name="cd_remove_screenshot">Hapus tangkapan layar</string>
+</resources>
